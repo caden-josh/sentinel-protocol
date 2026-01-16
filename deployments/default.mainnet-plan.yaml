@@ -1,0 +1,18 @@
+---
+id: 0
+name: Mainnet deployment
+network: mainnet
+stacks-node: "https://api.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoin.blockstack.com:8332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: sentinel-protocol
+            expected-sender: SP1JWWHAQQ359EBKV4X77KM716AVSFCQ1AH56RVFX
+            cost: 77050
+            path: contracts/sentinel-protocol.clar
+            anchor-block-only: true
+            clarity-version: 4
+      epoch: "3.3"
